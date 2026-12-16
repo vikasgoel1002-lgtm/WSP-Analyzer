@@ -1,0 +1,2 @@
+droplet_count,median_um,geomean_um,gstd,total_volume_mL,analyzed_area_cm2,coverage_pct,number_per_cm2,volume_uL_per_cm2,D32_um,gstd_log,sd_ln_d,D10_um,Dv10_um,D50_um,Dv50_um,D90_um,Dv90_um,below_range,above_range,file
+0,,,,0.0,0.1888504287499999,0.0,0.0,0.0,,1.0,,,,,,,,0,0,synthetic_cough_2.csv

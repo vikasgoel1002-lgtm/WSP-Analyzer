@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your research.
+title: 'WSP-Analyzer: Water-Sensitive Paper Analysis Toolkit'
+type: software
+authors:
+  - family-names: Goel
+    given-names: Vikas
+    affiliation: Virginia Tech
+version: 0.1.0

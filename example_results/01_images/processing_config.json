@@ -1,0 +1,50 @@
+{
+  "dpi": 1600,
+  "pixel_area_override": null,
+  "margin_mm": 2.5,
+  "threshold": 190,
+  "threshold_method": "manual",
+  "min_area": 1,
+  "max_area": 200000,
+  "morph_kernel": 1,
+  "close_iterations": 1,
+  "yellow_lower": [
+    15,
+    50,
+    80
+  ],
+  "yellow_upper": [
+    45,
+    255,
+    255
+  ],
+  "strip_kernel": 7,
+  "strip_close_iterations": 2,
+  "strip_min_area": 5000,
+  "strip_min_aspect": 2,
+  "expected_strips": null,
+  "strict_count": true,
+  "legacy_truncate": false,
+  "strip_order": "top_to_bottom",
+  "filter_fibers": true,
+  "max_ar": 4,
+  "min_circularity": 0.25,
+  "long_thin": true,
+  "thin_width": 3,
+  "long_length": 10,
+  "smear_override": true,
+  "smear_area": 2500,
+  "smear_width": 5,
+  "area_method": "contour",
+  "legacy_geometry": false,
+  "coefficients": [
+    1.364e-05,
+    0.4443,
+    -1.4758
+  ],
+  "calibration_range_um": null,
+  "bin_lower": 5,
+  "bin_second": 10,
+  "bin_growth": 1.5,
+  "bin_upper": 15000
+}
