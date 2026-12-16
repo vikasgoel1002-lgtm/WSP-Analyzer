@@ -233,7 +233,8 @@ A DOI will be added when the release is archived. When citing manuscript results
 
 ## License
 
-The source code is publicly viewable. An MIT license has been proposed but is not granted by this README. Software ownership, licensing, and any required institutional/project approvals must be confirmed before an open-source license is applied or the formal software release is archived. See [LICENSE_PENDING.md](LICENSE_PENDING.md).
+WSP-Analyzer is distributed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
 ## Feedback
 
