@@ -1,1 +1,0 @@
-No open-source license has been granted by this draft. Obtain confirmation of ownership, contributor rights and institutional/project approval before adding an approved license (MIT proposed). Do not distribute publicly until cleared.
