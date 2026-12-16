@@ -38,7 +38,7 @@ WSP-Analyzer/
 ├── requirements.txt
 ├── CITATION.cff
 ├── CHANGELOG.md
-└── LICENSE_PENDING.md     # Licensing status pending confirmation
+└── LICENSE.md     
 ```
 
 ## Installation
