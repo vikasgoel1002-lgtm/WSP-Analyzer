@@ -8,6 +8,17 @@
 
 WSP-Analyzer provides a reproducible, configurable workflow for processing scanned water-sensitive papers and characterizing deposited droplets. Originally developed for respiratory droplet deposition experiments, the toolkit can be adapted to other spray and deposition studies, subject to appropriate experimental calibration and validation.
 
+## Use WSP Analyzer Online
+
+Analyze scanned water-sensitive papers in a web browser without installing Python or writing code. The web application supports adjustable spatial calibration, stain detection and artifact rejection, interactive QA/QC, size distributions, and Excel/CSV export.
+
+- **[Launch WSP Analyzer Online](https://wsp-analyzer.streamlit.app/)**
+- [Software information and usage guide](https://vikasgoel.net/wsp-analyzer/)
+- [Web application source code](https://github.com/vikasgoel1002-lgtm/WSP-Analyzer-Web)
+- [Zenodo DOI: 10.5281/zenodo.25299084](https://doi.org/10.5281/zenodo.25299084)
+
+Use the local Python toolkit for reproducible batch workflows and very large scans that exceed cloud resource limits.
+
 ## Features
 
 - Automated yellow WSP strip detection, geometric alignment, and configurable edge cropping.
@@ -225,11 +236,11 @@ The initial automated tests passed during development, and all three notebooks h
 
 If you use WSP-Analyzer in your research, please cite the software and the specific version used. The repository includes a machine-readable [CITATION.cff](CITATION.cff) file.
 
-Proposed citation for version 0.1.0 (until a versioned archival DOI is available):
+Suggested citation for version 0.1.0 (GitHub source):
 
 > Goel, V. (2026). WSP-Analyzer: Water-Sensitive Paper Analysis Toolkit (Version 0.1.0) [Computer software]. GitHub. https://github.com/vikasgoel1002-lgtm/WSP-Analyzer
 
-A DOI will be added when the release is archived. When citing manuscript results, identify the actual code and settings used to generate those results.
+Archival record: [https://doi.org/10.5281/zenodo.25299084](https://doi.org/10.5281/zenodo.25299084). When citing manuscript results, identify the actual code version and settings used to generate those results.
 
 ## License
 
