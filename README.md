@@ -19,6 +19,12 @@ Analyze scanned water-sensitive papers in a web browser without installing Pytho
 
 Use the local Python toolkit for reproducible batch workflows and very large scans that exceed cloud resource limits.
 
+## Disclaimer
+
+WSP Analyzer is independently developed research software provided without warranty. Users are responsible for validating image-processing settings, spatial resolution, and droplet calibration for their specific applications. The software is not affiliated with or endorsed by any water-sensitive paper manufacturer.
+
+Stain diameters are derived from image measurements; droplet diameters are estimates based on empirical calibration, which may require validation for each paper product and experimental condition.
+
 ## Features
 
 - Automated yellow WSP strip detection, geometric alignment, and configurable edge cropping.
